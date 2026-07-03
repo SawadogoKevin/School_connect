@@ -1,0 +1,57 @@
+<resources>
+    <string name="app_name">School Connect</string>
+
+    <!-- Login -->
+    <string name="login_title">Suivi Scolaire</string>
+    <string name="login_subtitle">Connectez-vous pour suivre la scolarité de votre enfant</string>
+    <string name="email_hint">Adresse e-mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="login_button">Se connecter</string>
+    <string name="login_error">Email ou mot de passe incorrect</string>
+    <string name="login_no_account">Pas encore de compte ? </string>
+    <string name="login_register_link">Créer un compte</string>
+
+    <!-- Register -->
+    <string name="register_title">Créer un compte</string>
+    <string name="register_subtitle">Renseignez vos informations et le matricule de votre enfant</string>
+    <string name="nom_hint">Nom</string>
+    <string name="prenom_hint">Prénom</string>
+    <string name="telephone_hint">Téléphone (optionnel)</string>
+    <string name="password_confirm_hint">Confirmer le mot de passe</string>
+    <string name="matricule_hint">Matricule de l\'enfant</string>
+    <string name="register_button">Créer mon compte</string>
+    <string name="register_have_account">Déjà un compte ? </string>
+    <string name="register_login_link">Se connecter</string>
+    <string name="register_password_mismatch">Les mots de passe ne correspondent pas</string>
+
+    <!-- Ajouter enfant -->
+    <string name="ajouter_enfant_title">Ajouter un enfant</string>
+    <string name="ajouter_enfant_subtitle">Saisissez le matricule de l\'enfant à lier à votre compte</string>
+    <string name="ajouter_enfant_button">Ajouter</string>
+    <string name="ajouter_enfant_fab">Ajouter un enfant</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="moyenne_generale">Moyenne générale</string>
+    <string name="rang_classe">Rang dans la classe</string>
+    <string name="dernieres_notes">Dernières notes</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Accueil</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_paiements">Paiements</string>
+    <string name="nav_absences">Absences</string>
+    <string name="nav_annonces">Annonces</string>
+
+    <!-- Paiements -->
+    <string name="total_paye">Total payé</string>
+    <string name="reste_a_payer">Reste à payer</string>
+    <string name="telecharger_recu">Télécharger le reçu</string>
+
+    <!-- Commun -->
+    <string name="logout">Déconnexion</string>
+    <string name="change_password">Modifier le mot de passe</string>
+    <string name="erreur_reseau">Erreur réseau. Veuillez vérifier votre connexion.</string>
+    <string name="aucune_donnee">Aucune donnée disponible</string>
+    <string name="retry">Réessayer</string>
+</resources>

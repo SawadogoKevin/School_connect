@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème de base -->
+    <style name="Theme.SchoolConnect" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/color_success</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.SchoolConnect.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Thème sombre — MainActivity (tous les écrans app) -->
+    <style name="Theme.SchoolConnect.Dark" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/brand_primary</item>
+        <item name="colorPrimaryVariant">@color/brand_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/bg_primary</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">false</item>
+        <item name="android:windowBackground">@color/bg_primary</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <!-- Thème clair — Login / Register -->
+    <style name="Theme.SchoolConnect.LightStatusBar" parent="Theme.SchoolConnect.NoActionBar">
+        <item name="android:statusBarColor">@color/legacy_violet_background</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="23">true</item>
+        <item name="android:windowBackground">@color/legacy_violet_background</item>
+    </style>
+
+    <!-- Thème Login/Register (conserve accent violet pour les champs) -->
+    <style name="Theme.SchoolConnect.LoginRegister" parent="Theme.SchoolConnect.LightStatusBar">
+        <item name="colorPrimary">@color/legacy_violet_primary</item>
+        <item name="colorPrimaryVariant">@color/legacy_violet_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/legacy_violet_primary</item>
+    </style>
+
+</resources>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:name=".SchoolConnectApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SchoolConnect"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <!-- usesCleartextTraffic="true" est nécessaire car l'API tourne en http://
+             (php artisan serve) pendant le développement / la démo. -->
+
+        <activity
+            android:name=".ui.login.LoginActivity"
+            android:exported="true"
+            android:theme="@style/Theme.SchoolConnect.LoginRegister">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".ui.dashboard.MainActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SchoolConnect.Dark" />
+
+        <activity
+            android:name=".ui.dashboard.SelectionEnfantActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SchoolConnect.LightStatusBar" />
+
+        <activity
+            android:name=".ui.register.RegisterActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SchoolConnect.LoginRegister" />
+
+        <activity
+            android:name=".ui.dashboard.AjouterEnfantActivity"
+            android:exported="false"
+            android:label="@string/ajouter_enfant_title"
+            android:theme="@style/Theme.SchoolConnect.LightStatusBar" />
+
+        <activity
+            android:name=".ui.common.ChangePasswordActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SchoolConnect.LightStatusBar" />
+
+    </application>
+
+</manifest>

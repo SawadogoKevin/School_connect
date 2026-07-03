@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="14dp" app:cardElevation="1dp"
+    app:cardBackgroundColor="@color/card_white">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="16dp" android:gravity="top">
+
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivIconAnnonce"
+            android:layout_width="42dp" android:layout_height="42dp"
+            android:src="@drawable/ic_annonce"
+            android:scaleType="center"
+            android:padding="10dp"
+            android:background="@color/brand_pale"
+            app:tint="@color/brand_primary"
+            app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+            android:contentDescription="@null"
+            android:layout_marginEnd="14dp"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginBottom="4dp">
+                <TextView android:id="@+id/tvTitre"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="14sp" android:textStyle="bold"
+                    android:textColor="@color/text_on_light_primary"/>
+                <TextView android:id="@+id/tvDate"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="11sp" android:textColor="@color/text_on_light_secondary"
+                    android:layout_marginStart="8dp"/>
+            </LinearLayout>
+
+            <TextView android:id="@+id/tvContenu"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:textSize="12sp" android:textColor="@color/text_on_light_secondary"
+                android:maxLines="2" android:ellipsize="end"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <TextView android:id="@+id/tvClasse"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:textSize="11sp" android:textColor="@color/text_on_light_secondary"/>
+
+                <TextView android:id="@+id/tvType"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textSize="10sp" android:textStyle="bold"
+                    android:paddingStart="8dp" android:paddingEnd="8dp"
+                    android:paddingTop="3dp" android:paddingBottom="3dp"
+                    android:background="@drawable/bg_badge_info"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

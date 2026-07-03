@@ -1,0 +1,27 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class Absence extends Model
+{
+    protected $fillable = [
+        'eleve_id', 'annee_scolaire_id', 'date_absence', 'motif', 'justifiee',
+    ];
+
+    protected $casts = [
+        'date_absence' => 'date',
+        'justifiee'    => 'boolean',
+    ];
+
+    public function eleve()
+    {
+        return $this->belongsTo(Eleve::class);
+    }
+
+    public function anneeScolaire()
+    {
+        return $this->belongsTo(AnneeScolaire::class);
+    }
+}

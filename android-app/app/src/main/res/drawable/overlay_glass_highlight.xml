@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="300dp"
+    android:height="120dp"
+    android:viewportWidth="300"
+    android:viewportHeight="120">
+
+    <!-- Reflet lumineux doux, façon "bulle 3D", à superposer sur un fond dégradé -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M-20,-40 A180,70 0 0,1 320,-30 L320,30 A220,50 0 0,0 -20,20 Z" />
+
+</vector>
